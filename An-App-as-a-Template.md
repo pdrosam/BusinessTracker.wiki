@@ -12,7 +12,7 @@ To successfully compile the template application, it needs a name, color schemes
 
 ### favicon
 
-![favicon](src/favicon.svg)
+<img src="src/favicon.svg" width="100" alt="logo" title="icon"/>
 
 ### businessName
 

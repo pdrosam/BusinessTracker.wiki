@@ -16,22 +16,23 @@ To successfully compile the template application, it needs a name, color schemes
 
 ### businessName
 
-`FieldOperations`
+`Business Tracker`
 
 ### appName
 
-`FieldOperations`
+`BusinessTracker`
 
 ### appNameShort
 
-`FielOps`
+`BusinessTracker`
 
 ## Environment Variables
 
 ```
-VITE_BUSINESS_NAME=FieldOperations
-VITE_BUSINESS_APP_NAME=FieldOperations
-VITE_BUSINESS_APP_NAME_SHORT=FielOps
+VITE_BUSINESS_NAME=Business Tracker
+VITE_BUSINESS_APP_NAME=BusinessTracker
+VITE_BUSINESS_APP_NAME_SHORT=BusinessTracker
+VITE_BUSINESS_COLOR_SCHEME='#b59a6e'
 VITE_SUPABASE_DATABASE_URL=
 VITE_SUPABASE_ANON_KEY=
 ```
@@ -51,12 +52,20 @@ To compile the application, you need to fill different directories with favicons
 
 ### Netlify
 
-setup the repo, add and link the supabase plugin, setting this environment variables (Project Configuration > Environment variables > Environment variables)
+Setup the repo, add and link the supabase plugin, setting this environment variables (Project Configuration > Environment variables > Environment variables)
 
 ```
 VITE_BUSINESS_NAME=
 VITE_BUSINESS_APP_NAME=
 VITE_BUSINESS_APP_NAME_SHORT=
+VITE_BUSINESS_COLOR_SCHEME=
 ```
+> [!note]
+> `VITE_BUSINESS_COLOR_SCHEME` must be `hex: string`
+> eg.
+> ```
+> VITE_BUSINESS_COLOR_SCHEME='#b59a6e'
+> ```
+
 
 and environment variable prefix to `VITE` (Project Configuration > General > Supabase)
